@@ -1,4 +1,4 @@
-This page will walk you through the theory and implementation of Pyblish Endpoint, along with an example of how it is used in the current [Pyblish Maya Integration][maya].
+This page will walk you through the theory and implementation of Pyblish Endpoint - a RESTful interface towards externally running front-ends of Pyblish - along with an example of how it is used in the current [Pyblish Maya Integration][maya].
 
 ---
 
