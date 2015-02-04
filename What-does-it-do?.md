@@ -83,7 +83,8 @@ class EndpointService(object):
 
 class MayaService(pyblish_endpoint.service.EndpointService):
     def process(self, *args, **kwargs):
-        # Do whatever it is that you do, but do first pass it through this utility function.
+        # Do whatever it is that you do, but do first pass
+        # it through this utility function.
         return utils.executeInMainThreadWithResult(
             super(MayaService, self).process, *args, **kwargs)
 ```
