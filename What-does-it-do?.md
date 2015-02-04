@@ -8,7 +8,7 @@ The current GUI, [Pyblish QML][qml], runs as an external process to Maya. Becaus
 
 ### Ears And Mouths
 
-Similar to how people have both ears and mouths, Endpoint provides Maya with both which means that it and our GUI can have meaningful conversations. Much like they would automatically have if they were native Python scripts.
+Similar to how people have both ears and mouths, Endpoint provides Maya with both which means that it and our GUI can start to have have meaningful conversations. Much like they would automatically have if they were native Python scripts.
 
 Endpoint puts an ear and a mouth on Maya, and without it our GUI *could* speak to it, but Maya refuse to neither *hear* nor *talk* (like an old married couple), so for the GUI to work, we'll need Endpoint.
 
