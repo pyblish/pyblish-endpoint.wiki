@@ -1,5 +1,7 @@
 This page will walk you through the theory and implementation of Pyblish Endpoint, along with an example of how it is used in the current [Pyblish Maya Integration][maya].
 
+---
+
 The current GUI, [Pyblish QML][qml], runs as an external process to Maya. Because it is external, we can't get direct access to it via things like Qt signals and slots. Instead, we must tell Maya to "listen" for requests coming from the GUI. This listener is called [Pyblish Endpoint][endpoint].
 
 ### Ears And Mouths
