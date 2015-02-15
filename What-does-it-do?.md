@@ -104,22 +104,16 @@ from maya import utils
 
 class MayaService(pyblish_endpoint.service.EndpointService):
     def init(self, *args, **kwargs):
-        return utils.executeInMainThreadWithResult(
-            super(MayaService, self).init, *args, **kwargs)
+        orig = super(MayaService, self).init
+        return wrapper(orig, *args, **kwargs)
 
-    def process(self, *args, **kwargs):
-        return utils.executeInMainThreadWithResult(
-            super(MayaService, self).process, *args, **kwargs)
+    def next(self, *args, **kwargs):
+        orig = super(MayaService, self).next
+        return wrapper(orig, *args, **kwargs)
 
     def versions(self):
-        """Augment version information
-
-        In addition to all other version information,
-        include the version number of Pyblish Maya.
-
-        """
         versions = super(MayaService, self).versions()
-        versions["pyblish-maya"] = pyblish_maya.version.version
+        versions["pyblish-nuke"] = version
         return versions
 
 def server():
